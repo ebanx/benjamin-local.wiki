@@ -94,12 +94,12 @@ Array
             [hash] => 591b803da5549b6a1bac524b31e6eef55c2e67af8e40e1e4
             [pin] => 670071563
             [merchant_payment_code] => 248b2672f000e293268be28d6048d600
-            [order_number] =>
+            [order_number] => null
             [status] => PE
-            [status_date] =>
+            [status_date] => null
             [open_date] => 2017-05-16 19:42:05
-            [confirm_date] =>
-            [transfer_date] =>
+            [confirm_date] => null
+            [transfer_date] => null
             [amount_br] => 48.81
             [amount_ext] => 48.63
             [amount_iof] => 0.18
@@ -111,8 +111,8 @@ Array
             [boleto_url] => https://sandbox.ebanx.com/print/?hash=591b803da5549b6a1bac524b31e6eef55c2e67af8e40e1e4
             [boleto_barcode] => 34191760071244348372714245740007871600000004881
             [boleto_barcode_raw] => 34198716000000048811760012443483721424574000
-            [pre_approved] =>
-            [capture_available] =>
+            [pre_approved] => null
+            [capture_available] => null
             [customer] => Array
                 (
                     [document] => 40701766000118
