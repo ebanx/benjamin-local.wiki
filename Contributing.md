@@ -13,7 +13,7 @@ In order to contribute, you'll need to checkout the source from GitHub and
 install Benjamin's dependencies using Composer:
 
 ```bash
-git clone https://github.com/guzzle/guzzle.git
+git clone https://github.com/ebanx/benjamin.git
 cd benjamin && composer install --dev
 ```
 
