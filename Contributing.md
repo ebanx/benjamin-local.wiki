@@ -29,3 +29,15 @@ If you want to work on a feature and don't want to run all the tests you can use
 composer test-only TestClass              # run specific unit test class
 composer test-only TestClass::testMethod  # run specific unit test method
 ```
+
+We also check for duplicate code. You can run this test using the following composer script:
+
+```bash
+composer check-duplication
+```
+
+If you want to run both unit tests and code duplication check at once you can run the same command travis will run:
+
+```bash
+composer test-all
+```
