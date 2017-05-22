@@ -12,8 +12,7 @@ $payment = new Payment([
     //Payment properties
 ]);
 
-$paymentMethod = 'paymentMethod';
-$result = Benjamin($config)->gateways()->$paymentMethod()->create($payment);
+$result = EBANX($config)->create($payment);
 ```
 
 Example
@@ -28,6 +27,7 @@ $config = new Config([
 ]);
 
 $payment = new Payment([
+    'type' => 'boleto',
     'address' => new Address([
         'address' => 'Rua Rodrigues',
         'city' => 'Vila Malena d\'Oeste',
@@ -81,7 +81,7 @@ $payment = new Payment([
     'dueDate' => new \DateTime ('2017-05-20 01:47:31 UTC')
 ]);
 
-$result = Benjamin($config)->gateways()->boleto()->create($payment);
+$result = EBANX($config)->create($payment);
 ```
 
 The result will be something like this:
