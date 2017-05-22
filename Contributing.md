@@ -1,7 +1,7 @@
 Guidelines
 ----------
 
-1. Benjamin follows PSR-0, PSR-1, and PSR-2.
+1. Benjamin follows PSR-2 and PSR-4.
 2. Benjamin has a minimum PHP version requirement of PHP 5.4 while supports PHP 7.1. Pull requests must not require a PHP version greater than PHP 5.4 and must support PHP 7.1.
 3. Benjamin follows TDD. All pull requests must include unit tests to ensure the change works as
    expected and to prevent regressions.
