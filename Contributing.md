@@ -41,3 +41,10 @@ If you want to run both unit tests and code duplication check at once you can ru
 ```bash
 composer test-all
 ```
+
+We follow PSR-2, but Travis won't check it as StyleCI does it for us. But you can check in your own computer and even get it fixed for you by running the following commands:
+
+```bash
+composer style-check
+composer style-fix
+```
