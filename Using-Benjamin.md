@@ -1,18 +1,14 @@
 Getting Started
 ---------------
 
-It is very simple to use Benjamin. You will only need an instance of `Ebanx\Benjamin\Models\Configs\Config` and an instance of `Ebanx\Benjamin\Models\Payment`:
+It is very simple to use Benjamin. You will only need an instance of `Ebanx\Benjamin\Models\Configs\Config`:
 
 ```php
 $config = new Config([
     //Config properties
 ]);
 
-$payment = new Payment([
-    //Payment properties
-]);
-
-$result = EBANX($config)->create($payment);
+$ebanx = EBANX($config);
 ```
 
 Example
