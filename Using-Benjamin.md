@@ -48,7 +48,7 @@ $payment = new Payment([
         'phoneNumber' =>  '(43) 3965-4162'
     ]),
     'items' => [
-        '0' => new Item ([
+        new Item ([
             'sku' => 'S-NDI-359444',
             'name' => 'consequuntur perferendis',
             'description' => 'Aut aliquid quibusdam quidem neque alias aliquid culpa maxime. Totam voluptatum et fuga nesciunt expedita rerum.',
@@ -56,7 +56,7 @@ $payment = new Payment([
             'quantity' => 3,
             'type' => 'sed'
         ]),
-        '1' => new Item ([
+        new Item ([
             'sku' => 'X-LQF-592041',
             'name' => 'esse sint',
             'description' => 'Eligendi error iusto et ut. Cupiditate sint ut et in vitae non.',
