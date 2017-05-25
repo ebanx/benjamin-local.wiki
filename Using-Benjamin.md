@@ -78,6 +78,10 @@ $payment = new Payment([
 ]);
 
 $result = EBANX($config)->create($payment);
+
+// Type can also be explicit, like so:
+$result = EBANX($config)->boleto()->create($payment);
+
 ```
 
 The result will be something like this:
