@@ -84,7 +84,7 @@ $result = EBANX($config)->boleto()->create($payment);
 
 ```
 
-The result will be something like this:
+The result will be something like this (for now):
 
 ```php
 Array
