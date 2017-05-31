@@ -19,7 +19,8 @@ Here's a simple example of a working snippet that generates a sandbox payment wi
 ```php
 $config = new Config([
     'sandboxIntegrationKey' => 'YOUR_SANDBOX_INTEGRATION_KEY',
-    'isSandbox' => true
+    'isSandbox' => true,
+    'baseCurrency' => Currency::USD
 ]);
 
 $payment = new Payment([
@@ -34,7 +35,6 @@ $payment = new Payment([
         'zipcode' => '10493-222'
     ]),
     'amountTotal' => 48.63,
-    'currencyCode' => 'BRL',
     'deviceId' => 'b2017154beac2625eec083a5d45d872f12dc2c57535e25aa149d3bdb57cbdeb9',
     'merchantPaymentCode' => 'a6d690137e32c38db369beed8844e997',
     'note' => 'Example payment.',
