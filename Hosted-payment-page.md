@@ -4,16 +4,36 @@ You may also choose to redirect the user to our hosted payment page:
 To do that use the `hosted` gateway:
 ```
 $request = new Request([
-    'country' => Country::ARGENTINA, // Customer's country
-    'email' => 'john.doe@someserver.tld', // Customer's email
-    'amount' => 25.00, // Amount in your website's currency (the one set in $config)
-    'merchantPaymentCode' => $controlCode, // Your own transaction control code for this payment (must be unique)
-    'name' => 'Customer', // Customer's name (optional)
-    'orderNumber' => $orderId, // Your own order control code (optional)
-    'type' => 'potatoes', // Payment type code based on EBANX's API used for restricting payment methods (optional, don't change unless you know what you are doing)
-    'maxInstalments' => 36, // Number of maximum credit card instalments allowed if customer chooses credit card (optional)
-    'minInstalments' => 1, // Number of minimum credit card instalments allowed if customer chooses credit card (optional)
-    'userValues' => [] // Your custom values to be passed in every http request, up to 4 strings
+    // Customer's country
+    'country' => Country::ARGENTINA,
+
+    // Customer's email
+    'email' => 'john.doe@someserver.tld',
+
+    // Amount in your website's currency (the one set in $config)
+    'amount' => 25.00,
+
+    // Your own transaction control code for this payment (must be unique)
+    'merchantPaymentCode' => $controlCode,
+
+    // Customer's name (optional)
+    'name' => 'Customer',
+
+    // Your own order control code (optional)
+    'orderNumber' => $orderId,
+
+    // Payment type code based on EBANX's API used for restricting payment methods 
+    // (optional, don't change unless you know what you are doing)
+    'type' => 'potatoes',
+
+    // Number of maximum credit card instalments allowed if customer chooses credit card (optional)
+    'maxInstalments' => 36,
+
+    // Number of minimum credit card instalments allowed if customer chooses credit card (optional)
+    'minInstalments' => 1,
+
+    // Your custom values to be passed in every http request, up to 4 strings
+    'userValues' => []
 ]);
 EBANX($config)->hosted()->create($request);
 ```
