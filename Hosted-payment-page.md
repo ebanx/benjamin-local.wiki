@@ -4,20 +4,44 @@ You may also choose to redirect the user to our hosted payment page:
 To do that use the `hosted` gateway:
 ```
 $request = new Request([
-    // Customer's country
-    'country' => Country::ARGENTINA,
+    // Customer
+    'person' => new Person([
+        // Customer's email
+        'email' => 'john.doe@someserver.tld',
 
-    // Customer's email
-    'email' => 'john.doe@someserver.tld',
+        // Customer's name (optional)
+        'name' => 'Customer',
+    ]),
+
+    // Customer's Billing Address
+    'address' => new Address([
+        // Customer's Country
+        'country' => Country::ARGENTINA,
+
+        // Street name (optional)
+        'address' => 'Av. Díaz Vélez',
+
+        // Street number (optional)
+        'streetNumber' => '225B',
+
+        // Street complement (optional)
+        'streetComplement' => 'Bloco B Ap 2',
+
+        // Zip code (optional)
+        'zipCode' => '7630',
+
+        // State (optional)
+        'state' => 'Provincia de Buenos Aires',
+
+        // City (optional)
+        'city' => 'Buenos Aires'
+    ]),
 
     // Amount in your website's currency (the one set in $config)
     'amount' => 25.00,
 
     // Your own transaction control code for this payment (must be unique)
     'merchantPaymentCode' => $controlCode,
-
-    // Customer's name (optional)
-    'name' => 'Customer',
 
     // Your own order control code (optional)
     'orderNumber' => $orderId,
@@ -33,7 +57,15 @@ $request = new Request([
     'minInstalments' => 1,
 
     // Your custom values to be passed in every http request, up to 4 strings
-    'userValues' => []
+    'userValues' => [],
+
+    // Your Sub Account settings for used for localisation in our hosted checkout page
+    // (optional) and can only be used when enabled by your EBANX account manager
+    'subAccount' => new SubAccount([
+        // Sub Account name
+        'name' => 'Loja Ejemplo',
+        'imageUrl' => 'https://samplestore.com/assets/ar_logo.png'
+    ])
 ]);
 EBANX($config)->hosted()->create($request);
 ```
