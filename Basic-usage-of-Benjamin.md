@@ -20,7 +20,7 @@ Here's a simple example of a working snippet that generates a sandbox payment wi
 $config = new Config([
     'sandboxIntegrationKey' => 'YOUR_SANDBOX_INTEGRATION_KEY',
     'isSandbox' => true,
-    'baseCurrency' => Currency::USD
+    'baseCurrency' => Currency::BRL
 ]);
 
 $payment = new Payment([
@@ -42,10 +42,10 @@ $payment = new Payment([
         'type' => 'business',
         'birthdate' => new \DateTime('1978-03-29 08:15:51.000000 UTC'),
         'document' => '40701766000118',
-        'email' => 'sdasneves@r7.com',
+        'email' => 'test@test.com',
         'ip' => '30.43.84.28',
         'name' => 'Sr. Gustavo Fernando Valência',
-        'phoneNumber' =>  '(43) 3965-4162'
+        'phoneNumber' =>  '(41) 9999-9999'
     ]),
     'items' => [
         new Item ([
